@@ -5,6 +5,10 @@ Signature="$Windows NT$"
 DelReg=DefaultInstall.ntamd64.DelReg
 AddReg=DefaultInstall.ntamd64.AddReg
 
+[DefaultInstall.ntarm64]
+DelReg=DefaultInstall.ntamd64.DelReg
+AddReg=DefaultInstall.ntamd64.AddReg
+
 [DefaultInstall.ntamd64.DelReg]
 HKLM,%NtVdm64%\OTVDM
 HKLM,%NtVdm64%\OTVDM,,0x4000
